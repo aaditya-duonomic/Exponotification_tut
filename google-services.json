@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1033359975103",
+    "project_id": "exponotification-1072d",
+    "storage_bucket": "exponotification-1072d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1033359975103:android:c54217cff7f86a38a8dc0a",
+        "android_client_info": {
+          "package_name": "com.aadityaexpo.notificationtuto"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTe6vVrM16jy283GMJFSl8Ye_RoIfdgfM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
